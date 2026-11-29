@@ -71,6 +71,14 @@ window.LUMINIFEROUS = {
       date: '2026-11-21',
       tag: 'Physics, fluid dynamics',
       text: 'Two ways to watch a flowing fluid: follow a moving parcel (Lagrangian) or watch from fixed stations (Eulerian), and why our laws and our measurements do not match. Part 2.'
+    },
+    {
+      title: 'Chapter 3: Bridging the Lagrangian and Eulerian Views',
+      url: 'explainers/bridging-lagrangian-eulerian.html',
+      image: 'assets/thumbs/bridging-lagrangian-eulerian.webp',
+      date: '2026-11-29',
+      tag: 'Physics, fluid dynamics',
+      text: 'How do we apply laws written for moving fluid parcels to sensors fixed in space? A Himalayan cave thought experiment and a short video lead to the material derivative. Part 3.'
     }
   ]
 
