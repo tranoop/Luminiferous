@@ -60,6 +60,7 @@ footer{text-align:center;color:var(--muted);font:.85rem system-ui,sans-serif;pad
 .more .entry b{font-size:1rem}
 /* phone tab bar: keep all four tabs on one line */
 @media(max-width:520px){.bar{gap:4px 12px}.tabs{gap:2px}.tabs a{padding:6px 7px;font-size:.85rem}}
-/* Popular Science and Education tabs: fill the screen with a grid of tiles */
-.tiles-grid .entries{grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}
-.tiles-grid .entries>li{max-width:560px}
+/* Popular Science and Education tabs: three columns on laptops and desktops */
+.tiles-grid .entries{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:899px){.tiles-grid .entries{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:599px){.tiles-grid .entries{grid-template-columns:1fr}}
